@@ -1,0 +1,8 @@
+# Made in Blockbench 4.12.6
+newmtl m_ed926a50-7dd6-05cd-92ad-c99986fc02f0
+map_Kd grass_side.png
+newmtl m_3a68c41f-e49a-7f5f-a0f2-a365aaf427d4
+map_Kd grass_top.png
+newmtl m_eb899290-faf7-20c0-fe24-f51267657646
+map_Kd dirt.png
+newmtl none
